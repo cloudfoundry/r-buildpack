@@ -105,15 +105,15 @@ dependencies:
     source_sha256: 854b6a214f127d652de2e0e02d675fd53209b058c11911f56f8d41382ba654e3
 - name: r
   version: 4.4.3
-  uri: https://buildpacks.cloudfoundry.org/dependencies/r/r_4.4.3_linux_noarch_cflinuxfs4_63369a41.tgz
-  sha256: 63369a41da022565b2e0a05d80eb4d13a58ad7ccfb0dd9fb89e2c1317ae1f91e
+  uri: https://buildpacks.cloudfoundry.org/dependencies/r/r_4.4.3_linux_noarch_cflinuxfs4_5c0620fb.tgz
+  sha256: 5c0620fbbeeae0519c2302f972c8fdc15259a2e9b8cea292171b88fca0202f4b
   cf_stacks:
   - cflinuxfs4
   source: https://cran.r-project.org/src/base/R-4/R-4.4.3.tar.gz
   source_sha256: 0d93d224442dea253c2b086f088db6d0d3cfd9b592cd5496e8cb2143e90fc9e8
   dependencies:
   - name: Rserve
-    version: 1.8.19
+    version: 1.8.19.1
     source: https://cran.r-project.org/src/contrib/Rserve_1.8-19.tar.gz
     source_sha256:
   - name: forecast
@@ -125,20 +125,20 @@ dependencies:
     source: https://cran.r-project.org/src/contrib/plumber_1.3.3.tar.gz
     source_sha256:
   - name: shiny
-    version: 1.13.0
-    source: https://cran.r-project.org/src/contrib/shiny_1.13.0.tar.gz
+    version: 1.16.0
+    source: https://cran.r-project.org/src/contrib/shiny_1.16.0.tar.gz
     source_sha256:
 - name: r
   version: 4.4.3
-  uri: https://buildpacks.cloudfoundry.org/dependencies/r/r_4.4.3_linux_noarch_cflinuxfs5_0695c6ef.tgz
-  sha256: '0695c6efe8c35c56ef5ae074a423a0b64f3fc84b9f078750171b3d9c36c6427e'
+  uri: https://buildpacks.cloudfoundry.org/dependencies/r/r_4.4.3_linux_noarch_cflinuxfs5_8ef87927.tgz
+  sha256: 8ef8792752e8ec0b60b1964a46428a25323f0204edbc8761893318786f6c67c9
   cf_stacks:
   - cflinuxfs5
   source: https://cran.r-project.org/src/base/R-4/R-4.4.3.tar.gz
   source_sha256: 0d93d224442dea253c2b086f088db6d0d3cfd9b592cd5496e8cb2143e90fc9e8
   dependencies:
   - name: Rserve
-    version: 1.8.19
+    version: 1.8.19.1
     source: https://cran.r-project.org/src/contrib/Rserve_1.8-19.tar.gz
     source_sha256:
   - name: forecast
@@ -150,8 +150,8 @@ dependencies:
     source: https://cran.r-project.org/src/contrib/plumber_1.3.3.tar.gz
     source_sha256:
   - name: shiny
-    version: 1.13.0
-    source: https://cran.r-project.org/src/contrib/shiny_1.13.0.tar.gz
+    version: 1.16.0
+    source: https://cran.r-project.org/src/contrib/shiny_1.16.0.tar.gz
     source_sha256:
 - name: r
   version: 4.5.2
