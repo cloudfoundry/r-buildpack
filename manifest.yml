@@ -180,8 +180,8 @@ dependencies:
     source_sha256: b8e6d1641822308453e3d1e511837f67e2213400dacd6370b6846e116b238aa2
 - name: r
   version: 4.5.3
-  uri: https://buildpacks.cloudfoundry.org/dependencies/r/r_4.5.3_linux_noarch_cflinuxfs4_90e9b5af.tgz
-  sha256: 90e9b5aff080c9f2efc78777752abcde5ba98c0f0489830747d8ce6c3777ff05
+  uri: https://buildpacks.cloudfoundry.org/dependencies/r/r_4.5.3_linux_noarch_cflinuxfs4_9812843b.tgz
+  sha256: 9812843be37f533081a8e36b52d84d658dcfa8193f984ed465dfebddbae28eb2
   cf_stacks:
   - cflinuxfs4
   source: https://cran.r-project.org/src/base/R-4/R-4.5.3.tar.gz
@@ -200,13 +200,13 @@ dependencies:
     source: https://cran.r-project.org/src/contrib/plumber_1.3.3.tar.gz
     source_sha256:
   - name: shiny
-    version: 1.15.0
-    source: https://cran.r-project.org/src/contrib/shiny_1.15.0.tar.gz
+    version: 1.16.0
+    source: https://cran.r-project.org/src/contrib/shiny_1.16.0.tar.gz
     source_sha256:
 - name: r
   version: 4.5.3
-  uri: https://buildpacks.cloudfoundry.org/dependencies/r/r_4.5.3_linux_noarch_cflinuxfs5_7337c6e1.tgz
-  sha256: 7337c6e10a56d932b77aca261e6e0a118fba599f0cd38dea41325f1a695554c1
+  uri: https://buildpacks.cloudfoundry.org/dependencies/r/r_4.5.3_linux_noarch_cflinuxfs5_a6eb8590.tgz
+  sha256: a6eb8590b0b169d9048dd09979cb5854e1625786f255bd19d4078f3be4eac69d
   cf_stacks:
   - cflinuxfs5
   source: https://cran.r-project.org/src/base/R-4/R-4.5.3.tar.gz
@@ -225,8 +225,8 @@ dependencies:
     source: https://cran.r-project.org/src/contrib/plumber_1.3.3.tar.gz
     source_sha256:
   - name: shiny
-    version: 1.15.0
-    source: https://cran.r-project.org/src/contrib/shiny_1.15.0.tar.gz
+    version: 1.16.0
+    source: https://cran.r-project.org/src/contrib/shiny_1.16.0.tar.gz
     source_sha256:
 - name: r
   version: 4.6.2
