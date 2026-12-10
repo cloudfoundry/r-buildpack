@@ -180,8 +180,8 @@ dependencies:
     source_sha256: b8e6d1641822308453e3d1e511837f67e2213400dacd6370b6846e116b238aa2
 - name: r
   version: 4.5.3
-  uri: https://buildpacks.cloudfoundry.org/dependencies/r/r_4.5.3_linux_noarch_cflinuxfs4_90e9b5af.tgz
-  sha256: 90e9b5aff080c9f2efc78777752abcde5ba98c0f0489830747d8ce6c3777ff05
+  uri: https://buildpacks.cloudfoundry.org/dependencies/r/r_4.5.3_linux_noarch_cflinuxfs4_0676e0bf.tgz
+  sha256: 0676e0bf6c27b14ba78f3da66ef849d331237f6abe376e85c4c17bbd5404848a
   cf_stacks:
   - cflinuxfs4
   source: https://cran.r-project.org/src/base/R-4/R-4.5.3.tar.gz
@@ -192,21 +192,21 @@ dependencies:
     source: https://cran.r-project.org/src/contrib/Rserve_1.8-19.tar.gz
     source_sha256:
   - name: forecast
-    version: 9.0.2
-    source: https://cran.r-project.org/src/contrib/forecast_9.0.2.tar.gz
+    version: 9.1.0
+    source: https://cran.r-project.org/src/contrib/forecast_9.1.0.tar.gz
     source_sha256:
   - name: plumber
     version: 1.3.3
     source: https://cran.r-project.org/src/contrib/plumber_1.3.3.tar.gz
     source_sha256:
   - name: shiny
-    version: 1.15.0
-    source: https://cran.r-project.org/src/contrib/shiny_1.15.0.tar.gz
+    version: 1.16.0
+    source: https://cran.r-project.org/src/contrib/shiny_1.16.0.tar.gz
     source_sha256:
 - name: r
   version: 4.5.3
-  uri: https://buildpacks.cloudfoundry.org/dependencies/r/r_4.5.3_linux_noarch_cflinuxfs5_7337c6e1.tgz
-  sha256: 7337c6e10a56d932b77aca261e6e0a118fba599f0cd38dea41325f1a695554c1
+  uri: https://buildpacks.cloudfoundry.org/dependencies/r/r_4.5.3_linux_noarch_cflinuxfs5_722ac68f.tgz
+  sha256: 722ac68f53bd14a0610f8cc5adffd4037e87dd52f332086f8eb8fdc89addc2bc
   cf_stacks:
   - cflinuxfs5
   source: https://cran.r-project.org/src/base/R-4/R-4.5.3.tar.gz
@@ -217,16 +217,16 @@ dependencies:
     source: https://cran.r-project.org/src/contrib/Rserve_1.8-19.tar.gz
     source_sha256:
   - name: forecast
-    version: 9.0.2
-    source: https://cran.r-project.org/src/contrib/forecast_9.0.2.tar.gz
+    version: 9.1.0
+    source: https://cran.r-project.org/src/contrib/forecast_9.1.0.tar.gz
     source_sha256:
   - name: plumber
     version: 1.3.3
     source: https://cran.r-project.org/src/contrib/plumber_1.3.3.tar.gz
     source_sha256:
   - name: shiny
-    version: 1.15.0
-    source: https://cran.r-project.org/src/contrib/shiny_1.15.0.tar.gz
+    version: 1.16.0
+    source: https://cran.r-project.org/src/contrib/shiny_1.16.0.tar.gz
     source_sha256:
 - name: r
   version: 4.6.2
